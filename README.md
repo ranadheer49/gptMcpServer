@@ -1,2 +1,2 @@
 # gptMcpServer
-MCP server for chat research assistant
+MCP server for chat research assistant.
